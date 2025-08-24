@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #d8d3d3;
+  color: #000000;
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #1e1e1e;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar h2 {
+  color: #7117d8;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.sidebar img {
+  width: 200px;   
+  height: auto;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ccc;
+  transition: color 0.3s;
+}
+
+.sidebar ul li:hover {
+  color: #fff;
+}
+
+.sidebar input[type=\"text\"] {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2c2c2c;
+  color: #fff;
+}
+.sidebar ul li a:visited {
+  color: white;
+
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+}
+
+
+/*-------------------------------- Main content ----------------------------*/
+.content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+.content header h1 {
+  font-size: 38px;
+}
+
+
+
+.titulo{
+  max-width: 1000px;   /* mismo límite que el banner */
+  margin: 0px auto;   /* centra horizontalmente */
+  text-align: left;  /* centra el texto */
+  font-size: 1rem;     /* tamaño ajustable */
+  color: rgb(0, 0, 0);        /* o el color que uses */
+}
+
+.banner img{
+  width: 100%;
+  max-width: 1000px;   /* Tamaño máximo del banner */
+  height: auto;
+  display: block;
+  margin: 0 auto;      /* Centrado */
+  border-radius: 10px; /* Opcional: esquinas redondeadas */
+}
+
+.cuerpo{
+  max-width: 1000px;   /* mismo límite que el banner */
+  margin: 40px auto;   /* centra horizontalmente */
+  text-align: justify;  /* centra el texto */
+  font-size: 1.08rem;     /* tamaño ajustable */
+  color: rgb(0, 0, 0);        /* o el color que uses */
+}
+/*----------------------------------recomendaciones----------------------------------*/
+.recomendacion{
+  color: rgb(0, 0, 0); 
+  max-width: 1000px;   /* mismo límite que el banner */
+  margin: 5px auto;   /* centra horizontalmente */
+  text-align: left;  /* centra el texto */
+  font-size: 1rem;     /* tamaño ajustable */ 
+}
+.recomendacion h3{
+  color: rgb(0, 0, 0); 
+  max-width: 1000px;   /* mismo límite que el banner */
+  margin: 10px auto;   /* centra horizontalmente */
+  text-align: left;  /* centra el texto */
+  font-size: 1rem;     /* tamaño ajustable */ 
+}
+p{
+  margin-bottom: 20px;
+}
+hr{
+  border: none;             /* quita el borde por defecto */
+  height: 2px;              /* grosor de la línea */
+  background-color: #362f2b; /* color (ejemplo: naranja gamer) */
+  margin: 0; 
+}
+
+.videos {
+  width: 100%;
+  max-width: 720px; 
+  height: auto;
+  display: block;
+  margin: 10px auto;      /* Centrado */
+}
+
+/* -----------------------------------Cards 2----------------------------------- */
+.news2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* Centra horizontalmente */
+  gap: 20px;                 /* Espacio entre tarjetas */
+  max-width: 1000px;         /* Ancho máximo del contenedor */
+  margin: 20px auto;  
+}
+
+.card2 {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.card2 {
+  background-color: #2b2929;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 500px;
+  transition: transform 0.3s;
+}
+
+.card2:hover {
+  transform: scale(1.02);
+}
+
+.card2 img {
+  width: 200px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card2 h3 {
+  font-size: 18px;
+  margin: 10px;
+  color: #fff;
+}
+
+.card2 p {
+  font-size: 14px;
+  margin: 0 10px 10px 10px;
+  color: #ccc;
+}
+
+.formularios{
+  display:flex;
+  justify-content:center;   /* centra horizontal */
+  padding:24px 16px;
+}
+/*------------------------credits--------------------------*/
+.creditos {
+  background-color: #d8d3d3;   /* morado muy claro (fondo rectangular) */
+  color: #6b21a8;             /* morado intenso para el texto */
+  text-align: center;         /* centra el texto */
+  padding: 20px;              /* espacio interno */
+  font-size: 14px;
+  font-weight: 5000;
+  margin-top: 40px;           /* separación del contenido anterior */
+  border-top: 2px solid #9e9b9b; /* opcional: línea arriba */
+  /*obligacion de que agarre todo el borrde*/
+
+}
+
+/*---------------------formulario-----------------------------*/
+.formulario {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  width: 500px;
+  margin: auto;
+}
+.formulario h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.formulario label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+.formulario input, .formulario textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.formulario input[type="submit"] {
+  background: #007BFF;
+  color: white;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+}
+.formulario input[type="submit"]:hover {
+  background: #0056b3;
+}
